@@ -1,5 +1,5 @@
 # Rule Wiki: https://clash.wiki/configuration/rules.html
-version = "1.44.0"
+version = "1.44.1"
 
 [default]
 type = "DOMAIN-SUFFIX"  # Rule Type. "DOMAIN-SUFFIX" | "PROCESS-NAME" | "DOMAIN-KEYWORD"
@@ -667,7 +667,7 @@ arg = "heroesprofile.com"
 desc = "For Heroes of the Storm"
 
 [[rules]]
-arg = "wowf.io"
+arg = "assets.wowf.io"
 desc = "For WOWF"
 
 
