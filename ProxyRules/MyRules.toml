@@ -1,5 +1,5 @@
 # Rule Wiki: https://clash.wiki/configuration/rules.html
-version = "1.45.2"
+version = "1.46.0"
 
 [default]
 type = "DOMAIN-SUFFIX"  # Rule Type. "DOMAIN-SUFFIX" | "PROCESS-NAME" | "DOMAIN-KEYWORD"
@@ -289,6 +289,11 @@ desc = "For Canva"
 arg = "ferdium.org"
 blocked = true
 desc = "For Ferdium browser"
+
+[[rules]]
+arg = "winc.si"
+blocked = false
+desc = "For Winc Editor"
 
 
 # General::Entertainment
