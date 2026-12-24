@@ -1,6 +1,6 @@
 #!name=ShadowRocket My Rules
 #!desc=ShadowRocket My Rules
-#!version=1.45.2
+#!version=1.46.0
 
 [Rule]
 DOMAIN-SUFFIX, google.com, PROXY  # BLOCKED! For Google
@@ -61,6 +61,7 @@ DOMAIN-SUFFIX, optimizely.com, PROXY  # REDIRECTED! For Zoom
 DOMAIN-SUFFIX, nluug.nl, PROXY  # For RTSS FPS Monitor
 DOMAIN-SUFFIX, canva.com, PROXY  # REDIRECTED! For Canva
 DOMAIN-SUFFIX, ferdium.org, PROXY  # BLOCKED! For Ferdium browser
+DOMAIN-SUFFIX, winc.si, PROXY  # For Winc Editor
 DOMAIN-SUFFIX, tiktok.com, PROXY  # BLOCKED! For TikTok
 DOMAIN-SUFFIX, tiktokcdn.com, PROXY  # BLOCKED! For TikTok
 DOMAIN-SUFFIX, xmanhua.com, PROXY  # BLOCKED! For XManhua
