@@ -1,6 +1,6 @@
 #!name=ShadowRocket My Rules
 #!desc=ShadowRocket My Rules
-#!version=1.46.0
+#!version=1.47.0
 
 [Rule]
 DOMAIN-SUFFIX, google.com, PROXY  # BLOCKED! For Google
@@ -130,6 +130,7 @@ DOMAIN-SUFFIX, erkul.games, PROXY  # BLOCKED! For Star Citizen
 DOMAIN-SUFFIX, uexcorp.space, PROXY  # BLOCKED! For Star Citizen
 DOMAIN-SUFFIX, citizenwiki.cn, PROXY  # BLOCKED! For Star Citizen Wiki CN
 DOMAIN-SUFFIX, spviewer.eu, PROXY  # For Star Citizen Ships Performances Viewer
+DOMAIN-SUFFIX, scmdb.net, PROXY  # For Star Citizen Missions Database
 DOMAIN-SUFFIX, maxroll.gg, PROXY  # For Diablo/Last Epoch
 DOMAIN-SUFFIX, planner-assets.com, PROXY  # For Diablo
 DOMAIN-SUFFIX, battle.net, PROXY  # For Blizzard
